@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Management System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📦 Inventory Management</h1>
+            <p class="subtitle">Cloud Security Course - Two-Tier Application Demo</p>
+        </header>
+
+        <div class="status-bar">
+            <div class="status-item">
+                <span class="label">Web Tier:</span>
+                <span id="web-status" class="status">Checking...</span>
+            </div>
+            <div class="status-item">
+                <span class="label">Database:</span>
+                <span id="db-status" class="status">Checking...</span>
+            </div>
+        </div>
+
+        <main>
+            <section class="add-section">
+                <h2>Add New Item</h2>
+                <form id="add-item-form">
+                    <div class="form-group">
+                        <label for="item-name">Item Name *</label>
+                        <input type="text" id="item-name" required placeholder="e.g., Laptop, Monitor">
+                    </div>
+                    <div class="form-group">
+                        <label for="item-description">Description</label>
+                        <textarea id="item-description" rows="3" placeholder="Optional description"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Add Item</button>
+                </form>
+                <div id="add-message" class="message"></div>
+            </section>
+
+            <section class="items-section">
+                <div class="section-header">
+                    <h2>Inventory Items</h2>
+                    <button id="refresh-btn" class="btn btn-secondary">🔄 Refresh</button>
+                </div>
+                <div id="items-container">
+                    <p class="loading">Loading items...</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Cloud Security with IaC (Terraform) - Phase 1 & 2</p>
+            <p class="warning">⚠️ Educational Demo - Contains intentional security gaps for learning purposes</p>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
